@@ -4,6 +4,7 @@ title: "Vietnamese AI Benchmark: natural expressions, round 1"
 type: dataset
 authors:
   - name: "Liam (byliem.com)"
+doi: "10.5281/zenodo.25181540"
 license: CC-BY-4.0
 date-released: "2026-12-14"
 url: "https://byliem.com/ai-models/vietnamese"

@@ -28,6 +28,8 @@ configs:
 
 # Vietnamese AI Benchmark: natural expressions (round 1)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181540.svg)](https://doi.org/10.5281/zenodo.25181540)
+
 Can an AI model say what a Vietnamese speaker would actually say? This benchmark gives a model an English sentence, the situation it is said in and the speaker's attitude, then asks for the one Vietnamese sentence a native speaker would naturally say. Literal translations score low.
 
 Results, method and examples are published at **https://byliem.com/ai-models/vietnamese** (English: https://byliem.com/en/ai-models/vietnamese). This repository holds the raw data behind that page.
@@ -100,6 +102,6 @@ The confidence intervals overlap and human and AI rankings disagree, so the hone
 Data released under **CC BY 4.0**. Please credit and link the results page:
 
 ```
-Liam (byliem.com). Vietnamese AI Benchmark: natural expressions, round 1. November 2026.
+Liam (byliem.com). Vietnamese AI Benchmark: natural expressions, round 1. November 2026. https://doi.org/10.5281/zenodo.25181540
 https://byliem.com/ai-models/vietnamese
 ```
