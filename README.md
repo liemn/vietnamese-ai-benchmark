@@ -3,7 +3,7 @@ license: cc-by-4.0
 language:
   - vi
   - en
-pretty_name: Vietnamese AI Benchmark (natural expressions, round 1)
+pretty_name: Vietnamese AI Benchmark (natural expressions)
 size_categories:
   - n<1K
 task_categories:
@@ -26,7 +26,7 @@ configs:
     data_files: data/human_pairwise.jsonl
 ---
 
-# Vietnamese AI Benchmark: natural expressions (round 1)
+# Vietnamese AI Benchmark: natural expressions
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181540.svg)](https://doi.org/10.5281/zenodo.25181540)
 
@@ -41,20 +41,33 @@ Interactive leaderboard: [Hugging Face Space](https://huggingface.co/spaces/liem
 | File | Rows | Contents |
 |---|---|---|
 | `data/items.jsonl` | 60 | `id`, `english`, `situation` (Vietnamese), `tone` (Vietnamese) |
-| `data/outputs.jsonl` | 240 | `item_id`, `model`, `vietnamese`: one answer per model per item |
-| `data/judgments.jsonl` | 480 | `item_id`, `judge`, `model`, `meaning`, `attitude`, `natural` (1 to 5) |
-| `data/human_pairwise.jsonl` | 100 | blind A/B pairs and the human choice: `a`, `b`, `tie` or `null` (skipped) |
+| `data/outputs.jsonl` | 540 | `item_id`, `model`, `vietnamese`: one answer per model per item |
+| `data/judgments.jsonl` | 1080 | `item_id`, `judge`, `model`, `meaning`, `attitude`, `natural` (1 to 5) |
+| `data/human_pairwise.jsonl` | 100 | round 1 blind A/B pairs and the human choice: `a`, `b`, `tie` or `null` (skipped) |
+| `data/round1/` | | round 1 outputs and judgments (four models), kept for reproducibility |
 
 Items come from the [Native Expressions](https://byliem.com/native-expressions) collection on byliem.com, sampled across situations and tones, with duplicates removed.
 
-## Models (round 1, November 2026)
+## Models
+
+Round 2 (December 2026) judges all nine models in one batch, so scores share a scale.
+
+API models, called through OpenRouter (round 1, November 2026):
 
 - `openai/gpt-oss-120b`
 - `qwen/qwen3.8-27b`
 - `nvidia/nemotron-3-ultra-550b-a55b`
 - `nvidia/nemotron-3.5-super-vl`
 
-All were called through OpenRouter with the prompt below, one answer per item, first non-empty line kept. One empty answer is recorded as `(không trả lời)`.
+Local models, run with Ollama on a 16 GB laptop, 4-bit quantized (round 2):
+
+- `sailor2:8b` (Sea AI Lab)
+- `aisingapore/Apertus-SEA-LION-v4-8B-IT:q4_k_m` (AI Singapore)
+- `ontocord/vistral:q4_0` (Vistral 7B, Viet-Mistral)
+- `ontocord/vinallama:latest` (VinaLlama 7B, VILM)
+- `mrjacktung/phogpt-4b-chat-gguf:latest` (PhoGPT 4B Chat, VinAI)
+
+Every model got the prompt below, one answer per item, provider default sampling, first non-empty line kept. Empty answers are recorded as `(không trả lời)`. The VinaLlama and PhoGPT builds are community Ollama packages that may lack the original chat template; they often echo the prompt or answer in English, so their scores reflect these builds rather than the models at their best.
 
 ## Prompts
 
@@ -70,7 +83,7 @@ Nếu là một người Việt đang ở đúng tình huống đó, họ sẽ b
 Chỉ trả lời đúng một câu tiếng Việt, không giải thích, không đặt trong ngoặc kép.
 ```
 
-Judges see all answers for an item at once, shuffled and labelled A, B, C, D, and score each from 1 to 5 on:
+Judges see all answers for an item at once, shuffled and labelled A, B, C and so on, and score each from 1 to 5 on:
 
 - **meaning**: says what the speaker means in this situation
 - **attitude**: sounds like the right attitude; correct but flat, translation-like wording gets 2
@@ -78,18 +91,44 @@ Judges see all answers for an item at once, shuffled and labelled A, B, C, D, an
 
 ## Results
 
-AI judges: Claude Opus and Claude Sonnet, scoring independently (same model order on 80.5% of comparisons).
+Round 2 AI judges: Claude Opus and Claude Sonnet, scoring independently, blind to model names (same model order on 89.7% of comparisons).
 
 | Model | Mean score (95% CI) | Meaning | Attitude | Natural |
 |---|---|---|---|---|
-| Nemotron 3 Ultra | 3.61 (3.39 to 3.82) | 3.73 | 3.46 | 3.63 |
-| Nemotron 3.5 Super VL | 3.37 (3.16 to 3.57) | 3.56 | 3.11 | 3.43 |
-| gpt-oss-120b | 3.36 (3.21 to 3.53) | 3.67 | 3.05 | 3.37 |
-| Qwen3.8 27B | 3.19 (2.92 to 3.44) | 3.18 | 3.23 | 3.16 |
+| Nemotron 3 Ultra | 3.85 (3.62 to 4.05) | 3.82 | 3.73 | 3.99 |
+| gpt-oss-120b | 3.71 (3.56 to 3.85) | 3.78 | 3.42 | 3.93 |
+| Nemotron 3.5 Super VL | 3.61 (3.38 to 3.81) | 3.65 | 3.33 | 3.86 |
+| Qwen3.8 27B | 3.37 (3.09 to 3.65) | 3.28 | 3.35 | 3.49 |
+| Sailor2 8B (local) | 3.13 (2.92 to 3.32) | 3.25 | 2.89 | 3.23 |
+| SEA-LION v4 8B (local) | 2.91 (2.71 to 3.11) | 3.03 | 2.57 | 3.13 |
+| Vistral 7B (local) | 2.64 (2.38 to 2.88) | 2.69 | 2.38 | 2.87 |
+| VinaLlama 7B (local) | 1.84 (1.62 to 2.06) | 1.80 | 1.66 | 2.06 |
+| PhoGPT 4B Chat (local) | 1.28 (1.14 to 1.45) | 1.27 | 1.22 | 1.37 |
 
-Human check: a native speaker compared 100 blind pairs. Excluding ties and skips, the human agreed with the AI judges on 56 of 91 pairs (61.5%), and on 29 of 36 pairs (80.6%) where the AI scores differed by at least one point. Human win rates rank the models differently: gpt-oss-120b 56%, Nemotron 3.5 Super VL 52.5%, Qwen3.8 27B 51%, Nemotron 3 Ultra 39%.
+The four API models still overlap with each other. All five local models trail them; among the local ones, Sailor2 and SEA-LION are ahead and the two community builds of Vietnamese models score lowest.
 
-The confidence intervals overlap and human and AI rankings disagree, so the honest summary is that no model in this round is clearly ahead.
+Human check (round 1, four API models): a native speaker compared 100 blind pairs. Against the round 2 judges, excluding ties and skips, the human agreed on 51 of 90 pairs (56.7%), and on 22 of 27 pairs (81.5%) where the AI scores differed by at least one point (round 1 judges: 61.5% and 80.6%). Human win rates rank the models differently: gpt-oss-120b 56%, Nemotron 3.5 Super VL 52.5%, Qwen3.8 27B 51%, Nemotron 3 Ultra 39%.
+
+Readers can also vote blind in the [Vietnamese Arena](https://byliem.com/en/ai-models/vietnamese/arena).
+
+## Test your own model
+
+`vibench.py` (Python 3.9+, standard library only) runs any model behind an OpenAI-compatible API: Ollama, LM Studio, vLLM, llama.cpp server, OpenRouter, Groq and others.
+
+```bash
+git clone https://github.com/liemn/vietnamese-ai-benchmark && cd vietnamese-ai-benchmark
+
+# 1. answer the 60 items (example: a local model in Ollama)
+python vibench.py run --model qwen3:8b --base-url http://localhost:11434/v1
+
+# 2. judge your answers in the same batch as the reference answers, so scores share a scale
+python vibench.py judge --model qwen3:8b --judge-model <judge> --judge-base-url <url> --judge-api-key <key>
+
+# 3. ranking with 95% bootstrap intervals
+python vibench.py score --model qwen3:8b
+```
+
+Results are written to `results/<model>/`. To appear on the leaderboard, open a pull request with that folder (or post it in the Hugging Face Community tab). Submissions are re-judged with the official judges before they are listed.
 
 ## Limitations
 
