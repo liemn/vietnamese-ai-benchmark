@@ -1,0 +1,33 @@
+{
+  "upload_type": "dataset",
+  "title": "Vietnamese AI Benchmark: natural expressions, round 1",
+  "description": "<p>60 English lines with situation and attitude, the one-sentence Vietnamese answer of 4 open-weight LLMs, 1 to 5 scores from two blind Claude judges on meaning, attitude and naturalness, and 100 blind pairwise votes by a native Vietnamese speaker.</p><p>Results and method: <a href=\"https://byliem.com/ai-models/vietnamese\">https://byliem.com/ai-models/vietnamese</a></p>",
+  "creators": [
+    {
+      "name": "Liam",
+      "affiliation": "byliem.com"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Vietnamese",
+    "LLM evaluation",
+    "LLM-as-a-judge",
+    "human evaluation",
+    "pragmatics"
+  ],
+  "language": "vie",
+  "related_identifiers": [
+    {
+      "identifier": "https://byliem.com/ai-models/vietnamese",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/liemnguyendl/vietnamese-ai-benchmark",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
