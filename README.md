@@ -32,7 +32,7 @@ Can an AI model say what a Vietnamese speaker would actually say? This benchmark
 
 Results, method and examples are published at **https://byliem.com/ai-models/vietnamese** (English: https://byliem.com/en/ai-models/vietnamese). This repository holds the raw data behind that page.
 
-Mirrors: [Hugging Face](https://huggingface.co/datasets/liemnguyendl/vietnamese-ai-benchmark) · [GitHub](https://github.com/liemn/vietnamese-ai-benchmark). Item pool: [Native Expressions](https://huggingface.co/datasets/liemnguyendl/vi-native-expressions).
+Interactive leaderboard: [Hugging Face Space](https://huggingface.co/spaces/liemnguyendl/vietnamese-ai-benchmark). Mirrors: [Hugging Face](https://huggingface.co/datasets/liemnguyendl/vietnamese-ai-benchmark) · [GitHub](https://github.com/liemn/vietnamese-ai-benchmark). Item pool: [Native Expressions](https://huggingface.co/datasets/liemnguyendl/vi-native-expressions).
 
 ## What is in the data
 
