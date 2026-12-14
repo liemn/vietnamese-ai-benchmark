@@ -45,6 +45,8 @@ Interactive leaderboard: [Hugging Face Space](https://huggingface.co/spaces/liem
 | `data/judgments.jsonl` | 1080 | `item_id`, `judge`, `model`, `meaning`, `attitude`, `natural` (1 to 5) |
 | `data/human_pairwise.jsonl` | 100 | round 1 blind A/B pairs and the human choice: `a`, `b`, `tie` or `null` (skipped) |
 | `data/round1/` | | round 1 outputs and judgments (four models), kept for reproducibility |
+| `data/extra/` | 60 | PhoGPT answers from the community package with the broken template |
+| `ollama/` | | Modelfile that fixes the PhoGPT chat template |
 
 Items come from the [Native Expressions](https://byliem.com/native-expressions) collection on byliem.com, sampled across situations and tones, with duplicates removed.
 
@@ -65,9 +67,9 @@ Local models, run with Ollama on a 16 GB laptop, 4-bit quantized (round 2):
 - `aisingapore/Apertus-SEA-LION-v4-8B-IT:q4_k_m` (AI Singapore)
 - `ontocord/vistral:q4_0` (Vistral 7B, Viet-Mistral)
 - `ontocord/vinallama:latest` (VinaLlama 7B, VILM)
-- `mrjacktung/phogpt-4b-chat-gguf:latest` (PhoGPT 4B Chat, VinAI)
+- `phogpt-4b-chat-fixed` (PhoGPT 4B Chat, VinAI): the community package `mrjacktung/phogpt-4b-chat-gguf` with its chat template fixed, see `ollama/PhoGPT.Modelfile`
 
-Every model got the prompt below, one answer per item, provider default sampling, first non-empty line kept. Empty answers are recorded as `(không trả lời)`. The VinaLlama and PhoGPT builds are community Ollama packages that may lack the original chat template; they often echo the prompt or answer in English, so their scores reflect these builds rather than the models at their best.
+Every model got the prompt below, one answer per item, provider default sampling, first non-empty line kept. Empty answers are recorded as `(không trả lời)`. VinaLlama and PhoGPT come from community Ollama packages. The PhoGPT package writes `\n` as two literal characters in its template, so the model never saw VinAI's prompt format; it was rerun with a fixed template (`ollama/PhoGPT.Modelfile`, score 1.28 before the fix, 1.63 after; the broken-template answers are kept in `data/extra/`). Both models still often repeat the English line, so their scores reflect these 4-bit builds rather than the models at their best.
 
 ## Prompts
 
@@ -91,23 +93,23 @@ Judges see all answers for an item at once, shuffled and labelled A, B, C and so
 
 ## Results
 
-Round 2 AI judges: Claude Opus and Claude Sonnet, scoring independently, blind to model names (same model order on 89.7% of comparisons).
+Round 2 AI judges: Claude Opus and Claude Sonnet, scoring independently, blind to model names (same model order on 90.2% of comparisons).
 
 | Model | Mean score (95% CI) | Meaning | Attitude | Natural |
 |---|---|---|---|---|
-| Nemotron 3 Ultra | 3.85 (3.62 to 4.05) | 3.82 | 3.73 | 3.99 |
-| gpt-oss-120b | 3.71 (3.56 to 3.85) | 3.78 | 3.42 | 3.93 |
-| Nemotron 3.5 Super VL | 3.61 (3.38 to 3.81) | 3.65 | 3.33 | 3.86 |
-| Qwen3.8 27B | 3.37 (3.09 to 3.65) | 3.28 | 3.35 | 3.49 |
-| Sailor2 8B (local) | 3.13 (2.92 to 3.32) | 3.25 | 2.89 | 3.23 |
-| SEA-LION v4 8B (local) | 2.91 (2.71 to 3.11) | 3.03 | 2.57 | 3.13 |
-| Vistral 7B (local) | 2.64 (2.38 to 2.88) | 2.69 | 2.38 | 2.87 |
-| VinaLlama 7B (local) | 1.84 (1.62 to 2.06) | 1.80 | 1.66 | 2.06 |
-| PhoGPT 4B Chat (local) | 1.28 (1.14 to 1.45) | 1.27 | 1.22 | 1.37 |
+| Nemotron 3 Ultra | 3.86 (3.62 to 4.07) | 4.10 | 3.63 | 3.85 |
+| gpt-oss-120b | 3.74 (3.59 to 3.89) | 4.12 | 3.38 | 3.73 |
+| Nemotron 3.5 Super VL | 3.67 (3.44 to 3.87) | 3.94 | 3.38 | 3.68 |
+| Qwen3.8 27B | 3.32 (3.05 to 3.58) | 3.40 | 3.34 | 3.22 |
+| Sailor2 8B (local) | 3.11 (2.89 to 3.34) | 3.51 | 2.84 | 2.99 |
+| SEA-LION v4 8B (local) | 2.96 (2.76 to 3.17) | 3.32 | 2.55 | 3.03 |
+| Vistral 7B (local) | 2.65 (2.36 to 2.91) | 2.85 | 2.32 | 2.78 |
+| VinaLlama 7B (local) | 1.87 (1.65 to 2.09) | 1.84 | 1.63 | 2.14 |
+| PhoGPT 4B Chat (local, template fixed) | 1.63 (1.39 to 1.90) | 1.70 | 1.53 | 1.67 |
 
 The four API models still overlap with each other. All five local models trail them; among the local ones, Sailor2 and SEA-LION are ahead and the two community builds of Vietnamese models score lowest.
 
-Human check (round 1, four API models): a native speaker compared 100 blind pairs. Against the round 2 judges, excluding ties and skips, the human agreed on 51 of 90 pairs (56.7%), and on 22 of 27 pairs (81.5%) where the AI scores differed by at least one point (round 1 judges: 61.5% and 80.6%). Human win rates rank the models differently: gpt-oss-120b 56%, Nemotron 3.5 Super VL 52.5%, Qwen3.8 27B 51%, Nemotron 3 Ultra 39%.
+Human check (round 1, four API models): a native speaker compared 100 blind pairs. Against the round 2 judges, excluding ties and skips, the human agreed on 49 of 89 pairs (55.1%), and on 24 of 32 pairs (75.0%) where the AI scores differed by at least one point (round 1 judges: 61.5% and 80.6%). Human win rates rank the models differently: gpt-oss-120b 56%, Nemotron 3.5 Super VL 52.5%, Qwen3.8 27B 51%, Nemotron 3 Ultra 39%.
 
 Readers can also vote blind in the [Vietnamese Arena](https://byliem.com/en/ai-models/vietnamese/arena).
 

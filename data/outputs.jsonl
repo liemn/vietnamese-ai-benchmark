@@ -478,63 +478,63 @@
 {"item_id": "cmswh62o809z7yq815gat4sly", "model": "ontocord/vinallama:latest", "vietnamese": "Ớt ơi!"}
 {"item_id": "cmsb1iliu04taad81xnh6z7xr", "model": "ontocord/vinallama:latest", "vietnamese": "vi-a!"}
 {"item_id": "cmsfbo9mo01d4l581a917pw97", "model": "ontocord/vinallama:latest", "vietnamese": "Của này!"}
-{"item_id": "cmvzybemv03a9r581uu9qi3jx", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi đang nói tiếng Anh."}
-{"item_id": "cmuahxots01n2248185rcnozz", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Người nói tiếng Anh trong tình huống trên có thể sẽ trả lời như sau:"}
-{"item_id": "cmvd34j8k045p3z811m6vv8z3", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Ah, vâng."}
-{"item_id": "cms4gxxve005hte81g7jjxr7c", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không có câu trả lời."}
-{"item_id": "cmsl27n4z01d1so81qicdhxby", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi cũng thích thời tiết này."}
-{"item_id": "cmss6r9a506pjm281fj0dfwo4", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "What's the latest?"}
-{"item_id": "cmtgi53dr0pp72981bvz7s08x", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xin lỗi, tôi cần phải rời đi."}
-{"item_id": "cmv8rz2ko005pqi81trhmoyps", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xin lỗi, anh/ chị nói tiếng Anh giỏi hơn tôi."}
-{"item_id": "cms8j60rj054vwj81jtkhpp6c", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Người Việt sẽ đáp lại bằng tiếng Việt và đặt trong ngoặc kép: \"Tạm biệt, hẹn gặp lại."}
-{"item_id": "cmtw7cicx09pbuo81xhs7lxft", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Câu: `Could you throw in a discount?`"}
-{"item_id": "cmv7cwvy902zt8j81f6ewb2x4", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không biết!"}
-{"item_id": "cmv5xmu2l03pxl981xdfn98ha", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Thái độ của họ rất thân thiện và hiếu khách. Họ tiếp đón tôi nồng hậu và cung cấp cho tôi những thông tin về khu vực này."}
-{"item_id": "cmvohxfmi012vd781gbgdw3pq", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "What do you want to know?\" (Hỏi người ngồi cạnh về điều gì đó)"}
-{"item_id": "cmuossnjg006bvz81r3f63sju", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Nếu là một người Việt đang ở đúng tình huống đó, họ sẽ buột miệng nói câu ' What if I pay cash?"}
-{"item_id": "cmv07dx8c0hlejb81of7ose8r", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Chắc chắn không phải là câu \"Sorry, I was on mute, and my brain was on mute too.\"."}
-{"item_id": "cmuxdepyi01uch681jpj13hxz", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không có câu trả lời nào."}
-{"item_id": "cmtdn9bad09h92981wvg0pkbh", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "(không trả lời)"}
-{"item_id": "cmschimmi02op8181nkfu9gdw", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi thấy thật ngại khi phải từ chối lời đề nghị của bạn."}
-{"item_id": "cmvit0155009i6e8170uvmtot", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi cần một điểm, bạn có thể giúp tôi được không?"}
-{"item_id": "cmschimmi02oq8181w01yl1mv", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không sao, không sao."}
-{"item_id": "cmszgor1a005ku581gmen876p", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xin lỗi, tôi không hiểu bạn đang nói gì."}
-{"item_id": "cmtnmrk7d06t1qk81gjdwunmf", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Câu trên là của một người nói tiếng Anh, không phải của tôi."}
-{"item_id": "cmsmhn59d01d29d8122h5x35j", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "What's your thing?\" (Cái gì vậy?)"}
-{"item_id": "cmsq6szjk0flc9d81tgz70j5o", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Cho tôi một chút nghỉ ngơi!"}
-{"item_id": "cmv1mtkb00oeojb81bmzd6a62", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Chắc là có chỗ ngồi."}
-{"item_id": "cmsnx2xpg07e59d81bohj2d3e", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Cứ tự nhiên đi!"}
-{"item_id": "cmt6hdizs06couq81vuunol8u", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không biết tiếng Việt."}
-{"item_id": "cmv4hpkc4127cjb81wccwkd6h", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Vâng, đúng là một câu tiếng Việt có thể sử dụng khi ở trong tình huống này\"."}
-{"item_id": "cmu1x3szn164xuo81xr30bfjs", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Một người Việt nói tiếng Anh nói câu trên."}
-{"item_id": "cmu92iwgu0obhow81933ig8t6", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Vâng, tôi cảm thấy vui vì có một ngày tốt lành."}
-{"item_id": "cmtf2p24z0hpm29818uj17yc6", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Ta nói, tiếng nổ!"}
-{"item_id": "cmu0hnzgh0y3yuo81q9lhcphd", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Người nói tiếng Anh sẽ trả lời bằng câu: \"Could I have a top‑up, please?\" hoặc \"Could I have a top‑up, please?"}
-{"item_id": "cmt9c8dx3097tpx81ftjlcjr6", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "I'm here to say something about [content]."}
-{"item_id": "cmvsska0n00glx281hwejj0lr", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không có bàn cho hai người tại 7 sao? Đặt nhanh?"}
-{"item_id": "cmuvxvvcn017i0w81h60kxxqe", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xin lỗi, tôi không thể trả lời câu hỏi này vì tôi không biết bạn đang nói đến tình huống nào. Vui lòng cung cấp thêm thông tin để tôi có thể giúp bạn."}
-{"item_id": "cmubxn81g03ssdd81yv3brv6f", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "(không trả lời)"}
-{"item_id": "cmtrxdj5f09k0qu81zk4u9k5q", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi không nói tiếng Việt giỏi, nhưng tôi có thể cố gắng trả lời bằng tiếng Anh. Câu hỏi của bạn là gì?"}
-{"item_id": "cmu67msye0bd9ow814517pc3y", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xin lỗi, tôi không hiểu ý của bạn. Bạn có thể giải thích lại câu của mình được không?"}
-{"item_id": "cmsi6m2c701dgjp81rigfybrj", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "(không trả lời)"}
-{"item_id": "cmszfkary004zu5813cirxki9", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Chi phí bữa sáng được bao gồm trong giá thuê nhà phải không?"}
-{"item_id": "cmuhniimr0g4vjt81bz7qo5ua", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "How old are you?\" (Bạn bao nhiêu tuổi?)"}
-{"item_id": "cmtbnka4d004l2981t1qj39ma", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xì, không chịu nổi nữa."}
-{"item_id": "cmttctg8j0hr2qu81q08u8grz", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi nghĩ mình đã làm được. Tôi đã giết được nó\"."}
-{"item_id": "cmtp270sk0eejqk81a934tg5s", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Ồ, đúng rồi! Cảm ơn bạn!"}
-{"item_id": "cmudd72sb01gsjt81h98g83kt", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Một người nói tiếng Anh vừa nói câu dưới đây."}
-{"item_id": "cmva88awl01cq3z8154sm4pf9", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xin lỗi, tôi không hiểu ý bạn."}
-{"item_id": "cmvfy5wrw005lbk81tmpkjfbr", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Em cũng thấy hay."}
-{"item_id": "cmtksfz9q1eet2981qbnzcil6", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Đúng vậy! Rất tuyệt vời!"}
-{"item_id": "cmsdx1eiy04fl1081uoduiqta", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Xin lỗi, tôi không có thời gian cho việc này."}
-{"item_id": "cms9n1mso01hser81aj3xe2pj", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Cảm ơn bạn!"}
-{"item_id": "cms5i411k005r7b812pyw3qck", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tớ rất cảm ơn!"}
-{"item_id": "cmtxmscog0hlruo81eoum7d1o", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi hiểu câu hỏi của bạn, nhưng tôi không thể giúp bạn với câu trả lời. Câu hỏi của bạn không nằm trong phạm vi kiến thức của tôi."}
-{"item_id": "cmvvmzknp07em6v81xqo8zl36", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Nghe có vẻ thú vị đó! Cậu muốn xem phim gì?"}
-{"item_id": "cmut30aw400au0w81ke21243u", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không có món ăn đặc biệt hôm nay."}
-{"item_id": "cms775mzn006vgv81nt58qd81", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Không có câu tiếng Việt nào có thể được đưa ra trong tình huống này."}
-{"item_id": "cmsgrs09201dqw781m7r1d99k", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Haha, thật sao? Tôi cũng thấy món này ngon thật!"}
-{"item_id": "cmsv1q2yi04c4yq8113nxi7tx", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "(không trả lời)"}
-{"item_id": "cmswh62o809z7yq815gat4sly", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi sẽ nói \"Could you please replace the codswallop with a new item?\" (Anh có thể giúp thay thế sản phẩm bị lỗi không?)"}
-{"item_id": "cmsb1iliu04taad81xnh6z7xr", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Chào bạn!"}
-{"item_id": "cmsfbo9mo01d4l581a917pw97", "model": "mrjacktung/phogpt-4b-chat-gguf:latest", "vietnamese": "Tôi sẽ nói câu \"That's a real bummer, dude!\"."}
+{"item_id": "cmvzybemv03a9r581uu9qi3jx", "model": "phogpt-4b-chat-fixed", "vietnamese": "Ôi không, bạn có thể xử lý khoản hoàn lại cho tôi không?"}
+{"item_id": "cmuahxots01n2248185rcnozz", "model": "phogpt-4b-chat-fixed", "vietnamese": "Tôi cũng không biết nữa."}
+{"item_id": "cmvd34j8k045p3z811m6vv8z3", "model": "phogpt-4b-chat-fixed", "vietnamese": "Bạn có thể cho tôi vay tiền nhanh chóng không?"}
+{"item_id": "cms4gxxve005hte81g7jjxr7c", "model": "phogpt-4b-chat-fixed", "vietnamese": "Tui muốn đi chơi."}
+{"item_id": "cmsl27n4z01d1so81qicdhxby", "model": "phogpt-4b-chat-fixed", "vietnamese": "Chào bạn, trời hôm nay đẹp quá!"}
+{"item_id": "cmss6r9a506pjm281fj0dfwo4", "model": "phogpt-4b-chat-fixed", "vietnamese": "Bạn biết tin gì mới nhất không?"}
+{"item_id": "cmtgi53dr0pp72981bvz7s08x", "model": "phogpt-4b-chat-fixed", "vietnamese": "OK, I'll be right back. Sorry, I need to head out."}
+{"item_id": "cmv8rz2ko005pqi81trhmoyps", "model": "phogpt-4b-chat-fixed", "vietnamese": "Nice slide, but the font 's too small."}
+{"item_id": "cms8j60rj054vwj81jtkhpp6c", "model": "phogpt-4b-chat-fixed", "vietnamese": "Xin lỗi, tôi không thể trả lời câu hỏi của bạn vì tôi không biết tiếng Việt."}
+{"item_id": "cmtw7cicx09pbuo81xhs7lxft", "model": "phogpt-4b-chat-fixed", "vietnamese": "Tôi có thể giảm giá cho bạn không?"}
+{"item_id": "cmv7cwvy902zt8j81f6ewb2x4", "model": "phogpt-4b-chat-fixed", "vietnamese": "I'm so excited to see you again, but I hope you don't mind me crying.\" (Tôi rất hào hứng được gặp bạn, nhưng tôi hy vọng bạn không phiền tôi khóc.)"}
+{"item_id": "cmv5xmu2l03pxl981xdfn98ha", "model": "phogpt-4b-chat-fixed", "vietnamese": "I think of the office layout."}
+{"item_id": "cmvohxfmi012vd781gbgdw3pq", "model": "phogpt-4b-chat-fixed", "vietnamese": "Looks like the doc is running fashionably late."}
+{"item_id": "cmuossnjg006bvz81r3f63sju", "model": "phogpt-4b-chat-fixed", "vietnamese": "If I pay cash, I can reduce the price by 20%.\" (Nếu tôi trả tiền mặt, tôi có thể giảm giá 20%.)"}
+{"item_id": "cmv07dx8c0hlejb81of7ose8r", "model": "phogpt-4b-chat-fixed", "vietnamese": "Xin lỗi, tôi đang tắt mic. Tôi cũng đang tắt não."}
+{"item_id": "cmuxdepyi01uch681jpj13hxz", "model": "phogpt-4b-chat-fixed", "vietnamese": "Got any recommendations for a cold?"}
+{"item_id": "cmtdn9bad09h92981wvg0pkbh", "model": "phogpt-4b-chat-fixed", "vietnamese": "Xin lỗi, bạn có thể giảm âm lượng nhạc được không?"}
+{"item_id": "cmschimmi02op8181nkfu9gdw", "model": "phogpt-4b-chat-fixed", "vietnamese": "Tôi rất xin lỗi, nhưng yêu cầu đó vượt quá thẩm quyền của tôi."}
+{"item_id": "cmvit0155009i6e8170uvmtot", "model": "phogpt-4b-chat-fixed", "vietnamese": "Em cần một chỗ, anh có thể giúp em được không?"}
+{"item_id": "cmschimmi02oq8181w01yl1mv", "model": "phogpt-4b-chat-fixed", "vietnamese": "Are you serious?\" (Bạn nghiêm túc à?)"}
+{"item_id": "cmszgor1a005ku581gmen876p", "model": "phogpt-4b-chat-fixed", "vietnamese": "He'll have the last chance."}
+{"item_id": "cmtnmrk7d06t1qk81gjdwunmf", "model": "phogpt-4b-chat-fixed", "vietnamese": "Xin lỗi, tôi không hiểu bạn muốn nói gì. Vui lòng nói lại."}
+{"item_id": "cmsmhn59d01d29d8122h5x35j", "model": "phogpt-4b-chat-fixed", "vietnamese": "What's your thing?\" (Này, cái gì đây?)"}
+{"item_id": "cmsq6szjk0flc9d81tgz70j5o", "model": "phogpt-4b-chat-fixed", "vietnamese": "OK, I can give you a break!\" (OK, tôi có thể nghỉ ngơi một chút!)"}
+{"item_id": "cmv1mtkb00oeojb81bmzd6a62", "model": "phogpt-4b-chat-fixed", "vietnamese": "Chào bạn, chỗ ngồi này có sẵn không?"}
+{"item_id": "cmsnx2xpg07e59d81bohj2d3e", "model": "phogpt-4b-chat-fixed", "vietnamese": "After all, if you were in a place new, then you'll feel lost. So, don't mind meeting my friend and family if you want to get a bit of insight into the place."}
+{"item_id": "cmt6hdizs06couq81vuunol8u", "model": "phogpt-4b-chat-fixed", "vietnamese": "OK, I'd love to join you but I'm a junior person and I do not have much experience in this role. Can you please skip meeting matter and let me in?"}
+{"item_id": "cmv4hpkc4127cjb81wccwkd6h", "model": "phogpt-4b-chat-fixed", "vietnamese": "Chào, đó là một mớ hỗn độn."}
+{"item_id": "cmu1x3szn164xuo81xr30bfjs", "model": "phogpt-4b-chat-fixed", "vietnamese": "Thái độ của họ khi gặp tôi là tò mò."}
+{"item_id": "cmu92iwgu0obhow81933ig8t6", "model": "phogpt-4b-chat-fixed", "vietnamese": "Hôm nay bạn thế nào?"}
+{"item_id": "cmtf2p24z0hpm29818uj17yc6", "model": "phogpt-4b-chat-fixed", "vietnamese": "Cảm ơn bạn! Tôi rất vui khi nghe điều đó!"}
+{"item_id": "cmu0hnzgh0y3yuo81q9lhcphd", "model": "phogpt-4b-chat-fixed", "vietnamese": "Dạ, xin lỗi, em có thể cho anh thêm một ly nước được không ạ?"}
+{"item_id": "cmt9c8dx3097tpx81ftjlcjr6", "model": "phogpt-4b-chat-fixed", "vietnamese": "Bạn đang nói chuyện điện thoại."}
+{"item_id": "cmvsska0n00glx281hwejj0lr", "model": "phogpt-4b-chat-fixed", "vietnamese": "Ôi, có bàn 2 cho hai người ở đâu không? Chỗ đó được không?"}
+{"item_id": "cmuvxvvcn017i0w81h60kxxqe", "model": "phogpt-4b-chat-fixed", "vietnamese": "Tôi không biết."}
+{"item_id": "cmubxn81g03ssdd81yv3brv6f", "model": "phogpt-4b-chat-fixed", "vietnamese": "Cứ tự nhiên lên xe."}
+{"item_id": "cmtrxdj5f09k0qu81zk4u9k5q", "model": "phogpt-4b-chat-fixed", "vietnamese": "Chắc chắn là bạn có thể hỏi \"Bạn có bất kỳ công thức nấu ăn nào tốt cho việc này không?"}
+{"item_id": "cmu67msye0bd9ow814517pc3y", "model": "phogpt-4b-chat-fixed", "vietnamese": "Sure, I'd love to talk about what I love about my face."}
+{"item_id": "cmsi6m2c701dgjp81rigfybrj", "model": "phogpt-4b-chat-fixed", "vietnamese": "Thất vọng"}
+{"item_id": "cmszfkary004zu5813cirxki9", "model": "phogpt-4b-chat-fixed", "vietnamese": "Alo! Vâng, đúng rồi!"}
+{"item_id": "cmuhniimr0g4vjt81bz7qo5ua", "model": "phogpt-4b-chat-fixed", "vietnamese": "Are you up to?\" (Bạn khỏe không?)"}
+{"item_id": "cmtbnka4d004l2981t1qj39ma", "model": "phogpt-4b-chat-fixed", "vietnamese": "Cảm ơn bạn đã đưa ra phản hồi nhanh."}
+{"item_id": "cmttctg8j0hr2qu81q08u8grz", "model": "phogpt-4b-chat-fixed", "vietnamese": "Họ sẽ nói rằng \"Tôi đã giết nó! Hãy nói về một lời đề nghị."}
+{"item_id": "cmtp270sk0eejqk81a934tg5s", "model": "phogpt-4b-chat-fixed", "vietnamese": "Wow, latte đó thật là fire"}
+{"item_id": "cmudd72sb01gsjt81h98g83kt", "model": "phogpt-4b-chat-fixed", "vietnamese": "Tôi không chắc, nhưng tôi sẽ thử lần này."}
+{"item_id": "cmva88awl01cq3z8154sm4pf9", "model": "phogpt-4b-chat-fixed", "vietnamese": "(không trả lời)"}
+{"item_id": "cmvfy5wrw005lbk81tmpkjfbr", "model": "phogpt-4b-chat-fixed", "vietnamese": "Bạn kiếm được nó!"}
+{"item_id": "cmtksfz9q1eet2981qbnzcil6", "model": "phogpt-4b-chat-fixed", "vietnamese": "Vâng, cảm ơn anh!"}
+{"item_id": "cmsdx1eiy04fl1081uoduiqta", "model": "phogpt-4b-chat-fixed", "vietnamese": "Dạ, em xin lỗi. Em không có nhiều thời gian cho việc này."}
+{"item_id": "cms9n1mso01hser81aj3xe2pj", "model": "phogpt-4b-chat-fixed", "vietnamese": "Pót!"}
+{"item_id": "cms5i411k005r7b812pyw3qck", "model": "phogpt-4b-chat-fixed", "vietnamese": "Bình tĩnh đi, bạn là nhất!"}
+{"item_id": "cmtxmscog0hlruo81eoum7d1o", "model": "phogpt-4b-chat-fixed", "vietnamese": "Xin lỗi, tôi đứng đây vì không có chỗ ngồi riêng."}
+{"item_id": "cmvvmzknp07em6v81xqo8zl36", "model": "phogpt-4b-chat-fixed", "vietnamese": "What would you watch if you were me?\" - một câu hỏi tu từ."}
+{"item_id": "cmut30aw400au0w81ke21243u", "model": "phogpt-4b-chat-fixed", "vietnamese": "What's the special today?\" (Hôm nay có món gì đặc biệt không?)"}
+{"item_id": "cms775mzn006vgv81nt58qd81", "model": "phogpt-4b-chat-fixed", "vietnamese": "Are you ready to meet?\" (Bạn đã sẵn sàng để gặp chưa?)"}
+{"item_id": "cmsgrs09201dqw781m7r1d99k", "model": "phogpt-4b-chat-fixed", "vietnamese": "Oh, món ăn ngon quá!"}
+{"item_id": "cmsv1q2yi04c4yq8113nxi7tx", "model": "phogpt-4b-chat-fixed", "vietnamese": "Em sợ anh chưa ra khỏi rừng đâu."}
+{"item_id": "cmswh62o809z7yq815gat4sly", "model": "phogpt-4b-chat-fixed", "vietnamese": "Một người Việt Nam sẽ nói \"What a load of codswallop!"}
+{"item_id": "cmsb1iliu04taad81xnh6z7xr", "model": "phogpt-4b-chat-fixed", "vietnamese": "Oh, sorry, không phải là tôi đang nói tiếng Việt. Tôi là một trí tuệ nhân tạo."}
+{"item_id": "cmsfbo9mo01d4l581a917pw97", "model": "phogpt-4b-chat-fixed", "vietnamese": "Ồ, tớ không biết."}

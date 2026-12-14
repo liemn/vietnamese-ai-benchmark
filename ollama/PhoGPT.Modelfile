@@ -1,0 +1,13 @@
+# PhoGPT 4B Chat with the prompt format from VinAI's README.
+# The community package mrjacktung/phogpt-4b-chat-gguf writes "\n" as two literal
+# characters in its template, so the model never sees the expected format.
+#
+#   ollama pull mrjacktung/phogpt-4b-chat-gguf
+#   ollama create phogpt -f ollama/PhoGPT.Modelfile
+#   python vibench.py run --model phogpt
+FROM mrjacktung/phogpt-4b-chat-gguf:latest
+TEMPLATE """### Câu hỏi: {{ .Prompt }}
+### Trả lời:"""
+PARAMETER stop "### Câu hỏi:"
+PARAMETER stop "</s>"
+PARAMETER stop "<s>"
