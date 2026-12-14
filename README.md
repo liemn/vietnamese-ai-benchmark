@@ -32,6 +32,8 @@ Can an AI model say what a Vietnamese speaker would actually say? This benchmark
 
 Results, method and examples are published at **https://byliem.com/ai-models/vietnamese** (English: https://byliem.com/en/ai-models/vietnamese). This repository holds the raw data behind that page.
 
+Mirrors: [Hugging Face](https://huggingface.co/datasets/liemnguyendl/vietnamese-ai-benchmark) · [GitHub](https://github.com/liemn/vietnamese-ai-benchmark). Item pool: [Native Expressions](https://huggingface.co/datasets/liemnguyendl/vi-native-expressions).
+
 ## What is in the data
 
 | File | Rows | Contents |
@@ -41,7 +43,7 @@ Results, method and examples are published at **https://byliem.com/ai-models/vie
 | `data/judgments.jsonl` | 480 | `item_id`, `judge`, `model`, `meaning`, `attitude`, `natural` (1 to 5) |
 | `data/human_pairwise.jsonl` | 100 | blind A/B pairs and the human choice: `a`, `b`, `tie` or `null` (skipped) |
 
-Items come from the Native Expressions collection on byliem.com, sampled across situations and tones, with duplicates removed.
+Items come from the [Native Expressions](https://byliem.com/native-expressions) collection on byliem.com, sampled across situations and tones, with duplicates removed.
 
 ## Models (round 1, November 2026)
 

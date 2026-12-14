@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Vietnamese AI Benchmark: natural expressions, round 1"
+type: dataset
+authors:
+  - name: "Liam (byliem.com)"
+license: CC-BY-4.0
+date-released: "2026-12-14"
+url: "https://byliem.com/ai-models/vietnamese"
+repository: "https://huggingface.co/datasets/liemnguyendl/vietnamese-ai-benchmark"
+repository-code: "https://github.com/liemn/vietnamese-ai-benchmark"
+keywords: [vietnamese, llm-evaluation, llm-as-a-judge, human-evaluation]
